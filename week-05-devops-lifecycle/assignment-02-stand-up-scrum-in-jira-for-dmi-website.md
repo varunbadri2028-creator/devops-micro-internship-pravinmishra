@@ -20,7 +20,7 @@ Create a private, team-managed Scrum Space named `DevOps Micro-Internship Websit
 
 #### Screenshot 1 — Space confirmation or Space sidebar showing the Space name and key
 
-![Uploading Screenshot 2026-10-24 at 16.17.50.png…]()
+<img width="1399" height="894" alt="Screenshot 2026-11-29 at 18 02 05" src="https://github.com/user-attachments/assets/1b0335e8-2290-4011-bec6-afdbd1a1e81b" />
 
 
 ---
