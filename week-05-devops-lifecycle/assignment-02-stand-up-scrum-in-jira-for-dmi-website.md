@@ -50,13 +50,16 @@ Create all six required Stories (S1–S6) under the Epic, assign every Story to 
 
 #### Screenshot 3 — Backlog showing the Epic and all six Stories under it
 
-Add your screenshot here.
+<img width="884" height="807" alt="Screenshot 2026-11-29 at 18 20 20" src="https://github.com/user-attachments/assets/fb49e881-0a87-4734-b097-68bb7d26b64d" />
+
 
 ---
 
 #### Screenshot 4 — One opened Story showing its Story point estimate, acceptance criteria, and label
 
-Add your screenshot here.
+
+<img width="884" height="807" alt="Screenshot 2026-11-29 at 18 27 01" src="https://github.com/user-attachments/assets/30f86059-6a0a-42a7-b8bf-d74065736d43" />
+
 
 ---
 
