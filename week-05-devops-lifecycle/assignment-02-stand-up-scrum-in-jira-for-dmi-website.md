@@ -35,7 +35,8 @@ Create the Epic `Polish DMI Website UI & Deploy` to group the website UI and dep
 
 #### Screenshot 2 — Backlog showing the Epic panel enabled and the Epic visible
 
-Add your screenshot here.
+<img width="884" height="807" alt="Screenshot 2026-11-29 at 18 13 45" src="https://github.com/user-attachments/assets/0ebf40cc-caac-41e2-88f4-9c68603bac2a" />
+
 
 ---
 
