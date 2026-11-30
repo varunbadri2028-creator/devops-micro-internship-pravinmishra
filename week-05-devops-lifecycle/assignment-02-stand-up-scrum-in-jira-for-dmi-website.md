@@ -110,13 +110,14 @@ Create a one-week Sprint, move two or three Stories into it (approximately 3–5
 
 #### Screenshot 8 — Sprint 1 before starting, showing the selected Stories and Story Points
 
-Add your screenshot here.
+<img width="1093" height="777" alt="Screenshot 2026-11-30 at 10 00 24" src="https://github.com/user-attachments/assets/f4685ec6-50b3-403c-bdbf-9377f282e42e" />
+
 
 ---
 
 #### Screenshot 9 — Active Sprint board showing the started Sprint and Sprint Goal
+<img width="1100" height="768" alt="Screenshot 2026-11-30 at 10 00 58" src="https://github.com/user-attachments/assets/3c91e318-2299-40ba-8423-01a35f0dd297" />
 
-Add your screenshot here.
 
 ---
 
