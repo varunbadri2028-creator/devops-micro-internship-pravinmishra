@@ -20,7 +20,8 @@ Create the footer Story (`Add footer with version and deploy date`, 1 point, `fr
 
 #### Screenshot 1 — Sprint 1 created with the Story inside it
 
-Add your screenshot here.
+<img width="1105" height="782" alt="Screenshot 2026-11-30 at 11 19 15" src="https://github.com/user-attachments/assets/34d9fec2-abed-45e4-9047-f1f1dbf885bd" />
+
 
 ---
 
