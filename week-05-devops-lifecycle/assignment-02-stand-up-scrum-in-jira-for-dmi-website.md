@@ -73,13 +73,14 @@ Break down S2 (Primary button color refresh) and S4 (Footer with version and dat
 
 #### Screenshot 5 — S2 showing all four Sub-tasks
 
-Add your screenshot here.
+<img width="1096" height="769" alt="Screenshot 2026-11-29 at 18 43 28" src="https://github.com/user-attachments/assets/eb2e9976-5f55-4915-b656-c98fca1b5eab" />
 
 ---
 
 #### Screenshot 6 — S4 showing all four Sub-tasks
 
-Add your screenshot here.
+<img width="1103" height="807" alt="Screenshot 2026-11-29 at 18 37 23" src="https://github.com/user-attachments/assets/3b954c30-b05e-404c-bbbc-5ba7e43ef049" />
+
 
 ---
 
