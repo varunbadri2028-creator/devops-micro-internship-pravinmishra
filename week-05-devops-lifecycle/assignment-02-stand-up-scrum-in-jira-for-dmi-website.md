@@ -94,7 +94,9 @@ Apply the `frontend` label to S1, S2, S3, S5, and S6, and the `devops` label to 
 
 #### Screenshot 7 — Backlog or Story details showing labels applied to at least two visible Stories
 
-Add your screenshot here.
+<img width="1065" height="764" alt="Screenshot 2026-11-30 at 09 43 31" src="https://github.com/user-attachments/assets/161259da-b227-4f7b-9a57-7428757ee76a" />
+<img width="983" height="738" alt="Screenshot 2026-11-30 at 09 43 46" src="https://github.com/user-attachments/assets/a4b34810-18a0-4b58-abc3-92cf1ab2cc10" />
+
 
 ---
 
