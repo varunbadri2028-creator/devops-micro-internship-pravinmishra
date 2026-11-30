@@ -27,7 +27,8 @@ Create the footer Story (`Add footer with version and deploy date`, 1 point, `fr
 
 #### Screenshot 2 — Active Sprint board showing the Sprint Goal
 
-Add your screenshot here.
+<img width="1101" height="773" alt="Screenshot 2026-11-30 at 11 30 18" src="https://github.com/user-attachments/assets/0153a689-61fb-4186-9fd5-c9b5af5497a9" />
+
 
 ---
 
