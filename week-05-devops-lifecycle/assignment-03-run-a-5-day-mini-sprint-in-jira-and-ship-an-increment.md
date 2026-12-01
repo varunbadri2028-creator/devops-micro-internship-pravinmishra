@@ -42,19 +42,21 @@ Add the required footer text (`Pravin Mishra Portfolio v1.0 — Deployed on <DD 
 
 #### Screenshot 3 — Jira board showing the Day 1 Sub-task in Done
 
-Add your screenshot here.
+<img width="1100" height="765" alt="Screenshot 2026-11-30 at 18 27 21" src="https://github.com/user-attachments/assets/716b85c1-8c18-4117-92e5-f90570b94e8f" />
+
 
 ---
 
 #### Screenshot 4 — Successful Git commit output
-
-Add your screenshot here.
+<img width="907" height="511" alt="Screenshot 2026-12-01 at 09 32 35" src="https://github.com/user-attachments/assets/1f7b87a1-2082-4a06-9f28-3e31dffd8e61" />
+.
 
 ---
 
 #### Screenshot 5 — EC2 browser view showing the complete footer text, with the URL visible
 
-Add your screenshot here.
+<img width="1440" height="900" alt="Screenshot 2026-12-01 at 09 54 28" src="https://github.com/user-attachments/assets/54d9cb2e-f7aa-40a4-a155-81d7cfddcfae" />
+
 
 ---
 
