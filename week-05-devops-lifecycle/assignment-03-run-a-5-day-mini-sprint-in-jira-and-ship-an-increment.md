@@ -61,8 +61,8 @@ Add the required footer text (`Pravin Mishra Portfolio v1.0 — Deployed on <DD 
 ---
 
 #### Screenshot 6 — Jira Story comment showing the Day 1 Daily Scrum update
+<img width="1100" height="765" alt="Screenshot 2026-11-30 at 18 27 21" src="https://github.com/user-attachments/assets/50cf2703-3312-40a5-9581-2cbe5bb06120" />
 
-Add your screenshot here.
 
 ---
 
@@ -76,7 +76,8 @@ Update the footer so the deployment date is generated automatically (or updated 
 
 #### Screenshot 7 — Code editor showing the footer and date logic or deployment-time template snippet
 
-Add your screenshot here.
+<img width="623" height="105" alt="Screenshot 2026-12-02 at 12 23 12" src="https://github.com/user-attachments/assets/33cef52f-3456-4eb2-87b7-032e2832f92c" />
+
 
 ---
 
