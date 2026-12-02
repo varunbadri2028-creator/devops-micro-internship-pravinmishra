@@ -82,14 +82,15 @@ Update the footer so the deployment date is generated automatically (or updated 
 ---
 
 #### Screenshot 8 — EC2 browser view showing the updated footer with the current date
+<img width="1097" height="758" alt="Screenshot 2026-12-02 at 12 34 28" src="https://github.com/user-attachments/assets/e2fa2378-b857-4b5a-b7e7-fdca7ecee918" />
 
-Add your screenshot here.
+
 
 ---
 
 #### Screenshot 9 — README snippet documenting the footer and date behavior
+<img width="576" height="388" alt="Screenshot 2026-12-02 at 12 37 28" src="https://github.com/user-attachments/assets/59cfef09-7830-47d0-aa7e-12be5519a240" />
 
-Add your screenshot here.
 
 ---
 
