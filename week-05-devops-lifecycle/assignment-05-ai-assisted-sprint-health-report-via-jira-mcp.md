@@ -20,7 +20,8 @@ Generate an API token from your Atlassian account that the MCP server will use t
 
 #### Screenshot 1 — Jira API token creation confirmation page showing the token name, with the token value not visible
 
-Add your screenshot here.
+<img width="1097" height="603" alt="Screenshot 2026-12-07 at 15 18 35" src="https://github.com/user-attachments/assets/ef1f3354-0840-4942-baf8-0e2098b9d234" />
+
 
 ### Notes You Must Write (Very Important):
 
@@ -44,7 +45,8 @@ Create or update `.mcp.json` at your project root with a Jira MCP server block, 
 
 #### Screenshot 2 — `.mcp.json` open in VS Code showing the Jira server configuration
 
-Add your screenshot here.
+<img width="954" height="491" alt="Screenshot 2026-12-07 at 15 20 23" src="https://github.com/user-attachments/assets/82e34f78-c076-46c7-a65d-c2b97148f02f" />
+
 
 ### Notes You Must Write (Very Important):
 
@@ -73,7 +75,8 @@ Add your Jira site URL, account email, and API token to `.claude/settings.local.
 
 #### Screenshot 3 — `settings.local.json` open in VS Code showing the `env` section, with the actual token value blurred or covered
 
-Add your screenshot here.
+<img width="945" height="515" alt="Screenshot 2026-12-07 at 15 21 43" src="https://github.com/user-attachments/assets/2302d90a-c5b4-410e-a4a6-c92946385eda" />
+
 
 ### Notes You Must Write (Very Important):
 
@@ -98,7 +101,8 @@ Restart Claude Code and confirm the Jira MCP server shows as connected.
 
 #### Screenshot 4 — `/mcp` output showing `jira: connected`
 
-Add your screenshot here.
+<img width="887" height="101" alt="Screenshot 2026-12-07 at 15 24 57" src="https://github.com/user-attachments/assets/0d53aa7a-3c38-4183-a7c6-4c8632640490" />
+
 
 ---
 
@@ -112,7 +116,8 @@ Ask Claude to list the issues in your current active sprint through the Jira MCP
 
 #### Screenshot 5 — Claude's response showing the live sprint issue list retrieved via Jira MCP
 
-Add your screenshot here.
+<img width="1073" height="714" alt="Screenshot 2026-12-07 at 15 28 07" src="https://github.com/user-attachments/assets/572ef945-e51e-48f1-9149-c6e119ee3325" />
+
 
 ### Notes You Must Write (Very Important):
 
@@ -132,11 +137,13 @@ Create a `/sprint-health` skill restricted to read-only Jira tools plus `Read`, 
 
 #### Screenshot 6 — `SKILL.md` frontmatter showing `allowed-tools` limited to read-only Jira tools plus `Read`, with `disable-model-invocation: true`
 
-Add your screenshot here.
+<img width="676" height="389" alt="Screenshot 2026-12-07 at 15 29 30" src="https://github.com/user-attachments/assets/e35c4f72-32c2-42f8-95c6-612e9b8a4ff4" />
+
 
 #### Screenshot 7 — `/sprint-health` output showing the full triage report against your real sprint
 
-Add your screenshot here.
+<img width="1088" height="638" alt="Screenshot 2026-12-07 at 15 30 39" src="https://github.com/user-attachments/assets/f47aa36f-a23b-47cf-a717-7b0e70a0c872" />
+
 
 ### Notes You Must Write (Very Important):
 
@@ -171,7 +178,8 @@ Manually update one ticket on your board in the browser (for example, move a sto
 
 #### Screenshot 8 — Second `/sprint-health` run showing the report now reflects your manual board change
 
-Add your screenshot here.
+<img width="1078" height="614" alt="Screenshot 2026-12-07 at 15 31 56" src="https://github.com/user-attachments/assets/53bb6f45-2431-4f69-9f8d-44f969d3a92a" />
+
 
 ### Notes You Must Write (Very Important):
 
