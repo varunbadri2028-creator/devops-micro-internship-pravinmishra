@@ -82,8 +82,8 @@ This is not a course. It is an internship-style program — real deployments, re
 <!-- Week 04 → Git & GitHub -->
  [![Week 04 – Git](./badges/week-04.svg)](./week-04-git-and-github/)
 
-<!-- Week 05 → DevOps Lifecycle & Agile -->
-<!-- [![Week 05 – Agile](./badges/week-05.svg)](./week-05-devops-lifecycle/) -->
+-- Week 05 → DevOps Lifecycle & Agile --
+-- [![Week 05 – Agile](./badges/week-05.svg)](./week-05-devops-lifecycle/) --
 
 <!-- Week 06 → AWS Cloud -->
 <!-- [![Week 06 – AWS](./badges/week-06.svg)](./week-06-aws-cloud/) -->
@@ -135,7 +135,7 @@ This is not a course. It is an internship-style program — real deployments, re
 | 02 | Agentic AI with Claude Code | ✅ completed | ✅ completed | https://lnkd.in/p/dH4YMYUs | https://medium.com/@varunbadri2028/ultimate-agentic-ai-for-devops-5a99a35d7172 |
 | 03 | Linux & Bash for DevOps | ✅ completed | ✅ completed | https://lnkd.in/p/diCJNAe8 | https://medium.com/@varunbadri2028/from-linux-errors-to-recovery-my-ai-assisted-incident-triage-project-e4de1d208c4e |
 | 04 | Git & GitHub | ✅ completed | ✅ completed|https://lnkd.in/p/dtpGE5Cj| https://medium.com/@varunbadri2028/building-an-ai-assisted-git-safety-net-my-dmi-week-04-experience-8b3151b306f5|
-| 05 | DevOps Lifecycle & Agile | ⬜ Not Started | ⏳ Pending | — | — |
+| 05 | DevOps Lifecycle & Agile | ✅ completed| ✅ completed| https://lnkd.in/p/dmrxWYXw | https://medium.com/@varunbadri2028/from-blank-jira-boards-to-a-read-only-ai-sprint-health-agent-lessons-from-5-agile-devops-sprints-985ef66b4bbd?sharedUserId=varunbadri2028 |
 | 06 | AWS Cloud | ⬜ Not Started | ⏳ Pending | — | — |
 | 07 | Azure Cloud | ⬜ Not Started | ⏳ Pending | — | — |
 | 08 | Terraform | ⬜ Not Started | ⏳ Pending | — | — |
