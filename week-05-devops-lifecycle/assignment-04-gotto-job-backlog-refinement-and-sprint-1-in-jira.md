@@ -236,6 +236,7 @@ https://lnkd.in/p/dFnJsU3B
 
 #### Screenshot 14 — Published LinkedIn post
 
+![Uploading Screenshot 2026-12-07 at 15.04.25.png…]()
 
 
 ---
