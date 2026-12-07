@@ -20,7 +20,8 @@ Choose Team Mode or Solo Mode, and document how each Scrum role (Product Owner, 
 
 #### Screenshot 1 — Jira "Create project" screen, or the project sidebar after creation
 
-Add your screenshot here.
+<img width="1088" height="661" alt="Screenshot 2026-12-07 at 14 35 17" src="https://github.com/user-attachments/assets/c838161b-53fb-4198-87cf-8c1188ee5a8e" />
+
 
 ---
 
@@ -28,7 +29,17 @@ Add your screenshot here.
 
 Write one line for each role: PO (what you prioritized), SM (how you ensured process), Dev Lead (what you built), DevOps Lead (how you shipped).
 
-Write your answer here.
+Mode Selected: Team Mode
+
+We selected Team Mode and divided the Scrum responsibilities among team members to manage the project effectively.
+
+Product Owner (PO): Prioritized project features based on user needs and decided the important tasks to complete first.
+
+Scrum Master (SM): Ensured proper task distribution, tracked progress, and coordinated with team members.
+
+Dev Lead: Led the development of the application, including frontend, backend, and API integration.
+
+DevOps Lead: Managed GitHub repositories, code integration, testing, and deployment to ensure the application was successfully shipped.
 
 ---
 
@@ -42,7 +53,8 @@ Create a Team-managed Scrum project named `Gotto Job – Team <#>` (Team Mode) o
 
 #### Screenshot 2 — Project created page showing the project name and key
 
-Add your screenshot here.
+<img width="934" height="603" alt="Screenshot 2026-12-07 at 14 38 32" src="https://github.com/user-attachments/assets/06f3fd5a-e56d-488a-b888-34ed5e005d93" />
+
 
 ---
 
@@ -56,7 +68,9 @@ Create the Epic `Improve Gotto Job UI discoverability & trust` to group the UI i
 
 #### Screenshot 3 — Backlog showing the Epic panel with the Epic visible
 
-Add your screenshot here.
+
+<img width="1085" height="671" alt="Screenshot 2026-12-07 at 14 39 33" src="https://github.com/user-attachments/assets/ebc5a8fb-d89f-4a67-b4f6-1170d793cf4f" />
+
 
 ---
 
@@ -70,13 +84,15 @@ Create at least six Stories under the Epic, estimate each with 1, 2, or 3 story 
 
 #### Screenshot 4 — Backlog showing the Epic and at least six Stories under it
 
-Add your screenshot here.
+<img width="718" height="234" alt="Screenshot 2026-12-07 at 14 42 01" src="https://github.com/user-attachments/assets/f83fa586-5797-4d9d-8142-b612bdcc5877" />
+
 
 ---
 
 #### Screenshot 5 — One Story opened showing its Story Points and acceptance criteria filled in
 
-Add your screenshot here.
+<img width="725" height="229" alt="Screenshot 2026-12-07 at 14 42 13" src="https://github.com/user-attachments/assets/5b3ebb38-20c4-4d86-a052-aca965739b31" />
+
 
 ---
 
@@ -90,7 +106,8 @@ Confirm the Story Points (1, 2, or 3) for each Story and record brief reasoning 
 
 #### Screenshot 6 — Backlog showing Story Points visible, or two or three Stories opened showing their points
 
-Add your screenshot here.
+<img width="856" height="482" alt="Screenshot 2026-12-07 at 14 44 15" src="https://github.com/user-attachments/assets/6773fb71-b89a-488f-a145-097d724a669f" />
+
 
 ---
 
@@ -98,7 +115,29 @@ Add your screenshot here.
 
 For each story, explain in one or two lines why it is a 1, 2, or 3 (mention any debate, even in Solo Mode).
 
-Write your answer here.
+### Story Point Estimation and Discussion
+
+1. **Customer Chat Interface – 3 Points:** We assigned 3 points because it requires frontend development, user input handling, and backend API integration.
+
+2. **Upload FAQ Documents – 3 Points:** Document uploading and parsing require multiple steps, so we estimated 3 points.
+
+3. **Answers from Verified Documents – 3 Points:** This requires searching documents and generating accurate answers, making it a complex task.
+
+4. **Show Answer Sources – 2 Points:** Displaying source references is moderately complex and improves user trust.
+
+5. **Forward Unanswered Questions – 3 Points:** This requires fallback handling and integration with the human support workflow.
+
+6. **View Unanswered Questions – 2 Points:** Creating an admin page to display unanswered questions requires moderate development effort.
+
+7. **Manage Uploaded FAQs – 2 Points:** Adding, editing, and deleting FAQs involves basic database operations.
+
+8. **Track Question Status – 1 Point:** Tracking statuses such as Open, In Review, and Resolved is a simple feature.
+
+### Team Discussion
+
+We discussed the complexity of each story before assigning points. Some stories, like document processing and human escalation, required more effort, so we assigned 3 points. Simple tasks received 1 point, while moderately complex tasks received 2 points.
+
+In Solo Mode, the same estimates were reviewed individually based on implementation effort and complexity.
 
 ---
 
@@ -112,13 +151,13 @@ Create Sprint 1, move three or four Stories into it (approximately 3–6 points)
 
 #### Screenshot 7 — Sprint 1 with the selected Stories inside it
 
-Add your screenshot here.
+<img width="719" height="216" alt="Screenshot 2026-12-07 at 14 45 37" src="https://github.com/user-attachments/assets/68768815-6118-4a4e-be4d-c2b13ceb0a5c" />
 
 ---
 
 #### Screenshot 8 — One Story showing the Sub-tasks created
 
-Add your screenshot here.
+<img width="725" height="249" alt="Screenshot 2026-12-07 at 14 45 49" src="https://github.com/user-attachments/assets/7511fd37-8b01-48ae-acb2-2bfdadbfa12c" />
 
 ---
 
@@ -132,7 +171,8 @@ Open the Burndown Chart and confirm it exists for Sprint 1. It is acceptable if 
 
 #### Screenshot 9 — Burndown Chart page opened, even if empty
 
-Add your screenshot here.
+<img width="850" height="447" alt="Screenshot 2026-12-07 at 14 47 50" src="https://github.com/user-attachments/assets/d4986244-3344-43b4-8864-4efa36a13c2e" />
+
 
 ---
 
@@ -146,7 +186,7 @@ Implement one small UI-only Story from Sprint 1, commit it, deploy it live, and 
 
 #### Screenshot 10 — Jira board showing the Story moved to Done
 
-Add your screenshot here.
+<img width="1084" height="750" alt="Screenshot 2026-12-07 at 14 49 45" src="https://github.com/user-attachments/assets/11c04163-7453-4e65-9c2b-a9f0fd463398" />
 
 ---
 
