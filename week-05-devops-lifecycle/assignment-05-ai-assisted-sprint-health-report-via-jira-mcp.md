@@ -26,7 +26,11 @@ Add your screenshot here.
 
 Why does the MCP server need your site URL and account email in addition to the token?
 
-Add your answer here
+The MCP server needs the site URL, account email, and API token to connect securely to the correct Jira account.
+- Site URL: Identifies the Jira workspace or instance.
+- Account Email: Identifies the Jira user account for authentication.
+- API Token: Provides secure authorization to access Jira resources and perform permitted actions.
+All three work together to establish the connection and allow the MCP server to interact with Jira on the user's behalf.
 
 ---
 
@@ -46,7 +50,16 @@ Add your screenshot here.
 
 Compare this jira block to the github block from Week 2 Assignment 5. The GitHub server ran via npx (a Node.js package); this one runs via uvx (a Python package) — what stays exactly the same shape despite that difference, and why doesn't Claude Code care which language a given MCP server is written in?
 
-Add your answer here
+The main difference is that the GitHub MCP server uses npx (Node.js), whereas the Jira MCP server uses uvx (Python) to run the server.
+
+However, the configuration structure remains the same:
+- Both use an MCP server name.
+- Both define a command to launch the server.
+- Both pass arguments and environment variables.
+- Both establish communication through the MCP protocol.
+Claude Code does not care which programming language the MCP server is written in because MCP provides a common communication standard. As long as the server follows the MCP protocol, Claude Code can communicate with it, discover its tools, and use its capabilities.
+
+Conclusion: The implementation language changes, but the MCP configuration pattern and communication protocol remain the same.
 
 ---
 
@@ -66,7 +79,12 @@ Add your screenshot here.
 
 Why must JIRA_API_TOKEN live in settings.local.json and never in .mcp.json?
 
-Add your answer here
+JIRA_API_TOKEN must be stored in settings.local.json because it contains sensitive authentication information and should remain private to the individual user.
+- settings.local.json: Stores personal configuration and secret environment variables such as API tokens. It should not be shared or committed to GitHub.
+- .mcp.json: Stores the MCP server configuration, such as server name, command, arguments, and environment variable references.
+Keeping the token separate prevents accidental exposure of credentials when sharing project files or pushing code to GitHub.
+
+Conclusion: .mcp.json defines how the MCP server runs, while settings.local.json keeps sensitive credentials secure.
 
 ---
 
@@ -100,7 +118,7 @@ Add your screenshot here.
 
 How did you confirm this was real board data and not something Claude guessed?
 
-Add your answer here
+I confirmed it by checking the Jira board directly and comparing the information returned by the MCP server with the actual Jira project. I verified the project details, issue names, statuses, and sprint information in Jira. The data matched the live board, confirming that Claude Code was retrieving real Jira data through MCP rather than generating or guessing information.
 
 ---
 
@@ -124,11 +142,22 @@ Add your screenshot here.
 
 1. Which Jira MCP tools does this skill's allowed-tools list include, and which mutating tools (create issue, update issue, transition issue, add comment) does it deliberately exclude?
 
-Add your answer here
+The skill's allowed-tools list includes read-only Jira tools used to search issues, view issue details, retrieve project information, and inspect boards and sprint data.
+
+It deliberately excludes mutating tools such as:
+- Create Issue
+- Update Issue
+- Transition Issue
+- Add Comment
+This ensures the skill can retrieve and analyze Jira information but cannot make changes to the board.
 
 2. Why does a Scrum Master need this restriction more than almost any other role in this course?
 
-Add your answer here
+A Scrum Master must maintain transparency, accountability, and accurate sprint tracking. If AI can freely modify Jira issues, it might accidentally change task statuses, priorities, or sprint progress.
+
+Restricting AI to read-only access ensures that the Scrum Master remains in control of important decisions and that all board updates are intentional and approved.
+
+Conclusion: AI should assist the Scrum Master by providing information and insights, not independently changing project records.
 
 ---
 
@@ -148,7 +177,18 @@ Add your screenshot here.
 
 Map this assignment to Gather → Analyze → Human Act → Verify from Week 3 Assignment 6. Which step did you perform manually in the browser, and why must that step stay human?
 
-Add your answer here
+The Jira MCP assignment follows the Gather → Analyze → Human Act → Verify workflow:
+1. Gather: Used the Jira MCP server to collect real project, issue, sprint, and board information.
+2. Analyze: Claude Code analyzed the retrieved Jira data and provided useful insights.
+3. Human Act: I manually performed actions in the Jira browser, such as creating or updating issues and changing task statuses.
+4. Verify: I checked the Jira board in the browser to confirm that the changes were successfully applied.
+Which step was manual?
+
+The Human Act step was performed manually in the browser.
+
+Why must it stay human?
+
+Important project changes should require human approval to prevent accidental updates, maintain accountability, and ensure that sprint decisions are intentional.
 
 ---
 
