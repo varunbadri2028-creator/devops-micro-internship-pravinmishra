@@ -192,13 +192,15 @@ Implement one small UI-only Story from Sprint 1, commit it, deploy it live, and 
 
 #### Screenshot 11 — Git commit output
 
-Add your screenshot here.
+<img width="560" height="250" alt="Screenshot 2026-12-07 at 14 59 38" src="https://github.com/user-attachments/assets/6d925d80-1f75-4465-92ce-7fc89d74c6b7" />
+
 
 ---
 
 #### Screenshot 12 — Live URL in the browser showing the UI change, with the URL visible
 
-Add your screenshot here.
+<img width="671" height="382" alt="Screenshot 2026-12-07 at 15 00 26" src="https://github.com/user-attachments/assets/17767ca8-85bf-4c02-bcbe-6ca0b9c6900d" />
+
 
 ---
 
@@ -212,7 +214,7 @@ Add a retro comment covering what went well, what to improve, one Scrum pillar o
 
 #### Screenshot 13 — Jira retro comment visible
 
-Add your screenshot here.
+![Uploading Screenshot 2026-12-07 at 15.01.35.png…]()
 
 ---
 
@@ -248,18 +250,18 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Task 1: Team Mode or Solo Mode selected and all four roles documented (Screenshot 1 & Notes)
-- [ ] Task 2: Team-managed Scrum project created with the required name (Screenshot 2)
-- [ ] Task 3: UI improvement Epic created (Screenshot 3)
-- [ ] Task 4: 6–8 Stories added under the Epic and ranked by value (Screenshots 4 & 5)
-- [ ] Task 5: Story Points set (1, 2, or 3) with reasoning recorded (Screenshot 6 & Notes)
-- [ ] Task 6: Sprint 1 created with Sprint Goal, 3–4 Stories, and Sub-tasks (Screenshots 7 & 8)
-- [ ] Task 7: Burndown Chart opened (Screenshot 9)
-- [ ] Task 8: One UI-only increment implemented, committed, deployed, and verified (Screenshots 10–12)
-- [ ] Task 9: Retro comment with one Scrum pillar and one Scrum value (Screenshot 13)
-- [ ] Task 10: Mandatory LinkedIn post published with the live URL, backlog refinement, Sprint planning, one shipped increment, proof, and Screenshot 14
-- [ ] Full Name visible in required screenshots
-- [ ] No sensitive data exposed
+- [✅] Task 1: Team Mode or Solo Mode selected and all four roles documented (Screenshot 1 & Notes)
+- [✅] Task 2: Team-managed Scrum project created with the required name (Screenshot 2)
+- [✅] Task 3: UI improvement Epic created (Screenshot 3)
+- [✅] Task 4: 6–8 Stories added under the Epic and ranked by value (Screenshots 4 & 5)
+- [✅] Task 5: Story Points set (1, 2, or 3) with reasoning recorded (Screenshot 6 & Notes)
+- [✅] Task 6: Sprint 1 created with Sprint Goal, 3–4 Stories, and Sub-tasks (Screenshots 7 & 8)
+- [✅] Task 7: Burndown Chart opened (Screenshot 9)
+- [✅] Task 8: One UI-only increment implemented, committed, deployed, and verified (Screenshots 10–12)
+- [✅] Task 9: Retro comment with one Scrum pillar and one Scrum value (Screenshot 13)
+- [✅] Task 10: Mandatory LinkedIn post published with the live URL, backlog refinement, Sprint planning, one shipped increment, proof, and Screenshot 14
+- [✅] Full Name visible in required screenshots
+- [✅] No sensitive data exposed
 
 ---
 
