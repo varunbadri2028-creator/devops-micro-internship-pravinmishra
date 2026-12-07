@@ -111,19 +111,19 @@ Improve the footer's spacing, contrast, and readability, then validate it at bot
 
 #### Screenshot 11 — Desktop EC2 view showing the polished footer
 
-Add your screenshot here.
+<img width="656" height="609" alt="Screenshot 2026-12-07 at 14 15 08" src="https://github.com/user-attachments/assets/edbe8ce1-b0d3-461b-ac30-e329c4aa01ad" />
 
 ---
 
 #### Screenshot 12 — Mobile responsive view showing the footer remains readable
 
-Add your screenshot here.
+<img width="656" height="609" alt="Screenshot 2026-12-07 at 14 15 08" src="https://github.com/user-attachments/assets/cdc0e52e-7593-4997-8274-6c176be527c0" />
 
 ---
 
 #### Screenshot 13 — Jira Story comment showing the Day 3 Daily Scrum update
 
-Add your screenshot here.
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/9d7ed49b-163b-4a6c-83ee-f5ed213367f0" />
 
 ---
 
@@ -137,7 +137,8 @@ Replace the existing homepage tagline with the required DMI Website call-to-acti
 
 #### Screenshot 14 — EC2 browser view showing "Start your DevOps Journey here" and the clickable "Visit the DMI Website" link
 
-Add your screenshot here.
+<img width="919" height="532" alt="image" src="https://github.com/user-attachments/assets/e57d942a-885e-4315-9c46-e1cc9374645c" />
+
 
 ---
 
@@ -151,19 +152,22 @@ Record a two-to-three-minute demo video of the shipped footer, add a retrospecti
 
 #### Screenshot 15 — Burndown Chart for Sprint 1
 
-Add your screenshot here.
+<img width="1068" height="606" alt="Screenshot 2026-12-07 at 14 19 03" src="https://github.com/user-attachments/assets/cadfd075-1362-406c-8917-bd39c0d7ce11" />
+
 
 ---
 
 #### Screenshot 16 — Jira retrospective comment
 
-Add your screenshot here.
+<img width="1072" height="615" alt="Screenshot 2026-12-07 at 14 21 24" src="https://github.com/user-attachments/assets/e788ee19-2cab-4e78-8b85-e2ffa22a30ed" />
+
 
 ---
 
 #### Screenshot 17 — Final EC2 browser view showing the complete footer requirement
 
-Add your screenshot here.
+<img width="752" height="196" alt="Screenshot 2026-12-07 at 14 22 17" src="https://github.com/user-attachments/assets/d18cca75-574f-4990-a5a8-651d50f16bb2" />
+
 
 ---
 
@@ -171,7 +175,7 @@ Add your screenshot here.
 
 Paste your unlisted YouTube or accessible Google Drive demo-video link here:
 
-`Add your URL here`
+https://share.google/ry3IwTR4AYOOWPYb6
 
 ---
 
